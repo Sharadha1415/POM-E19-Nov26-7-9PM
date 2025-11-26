@@ -1,0 +1,46 @@
+Initialize browser
+Launch the application
+click on login
+Give Invalid username and pwd
+click on login btn
+validate unsuccessfull login
+
+----------------------------------------------------------------------
+Initialize browser
+Launch the application
+click on login
+Give valid username and pwd
+click on login btn
+validate successfull login
+Hover to computers
+click on desktop
+sort by price
+view as list
+click on simple computer
+select the processor
+click on add to cart
+click on shopping cart
+select country
+click on checkbox
+checkout
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
